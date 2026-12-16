@@ -1,6 +1,6 @@
 # Fluxo Financeiro
 
-API de controle financeiro pessoal — lançamentos diários, gastos de cartão de
+API de controle financeiro pessoal: lançamentos diários, gastos de cartão de
 crédito, contas e gastos fixos mensais, valores a receber e acompanhamento de
 investimentos (ações e FIIs).
 
