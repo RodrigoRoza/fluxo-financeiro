@@ -32,3 +32,8 @@ bin/
 .idea/
 *.iml
 out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
